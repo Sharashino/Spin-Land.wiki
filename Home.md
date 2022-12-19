@@ -9,6 +9,7 @@ Welcome to the Spin-Land wiki!
 * loop
 
 #### 2. SYMBOLE
+```
 * Skater - funkcja specjalna      | Szansa 2%
 * Nasiono - nasiono do posadzenia | Szansa 5%
 * Obroty - obroty do krencenia    | Szansa 5%
@@ -18,7 +19,7 @@ Welcome to the Spin-Land wiki!
 * Water - woda do podlania        | Szansa 25%
 * Kaska - kaska                   | Szansa 21%
 * Kaska Mała - mała kaska         | Szansa 20%
-
+```
 
 #### 3. LINIE
 ```
