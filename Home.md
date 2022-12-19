@@ -1,6 +1,6 @@
 Welcome to the Spin-Land wiki!
 
-#### 1. LOOP
+# 1. LOOP
 * Gracz wybiera ilość pieniędzy za które chce zakręcić
 * Losowo z puli losuje się 9 symboli
 * Gracz wygrywa wylosowaną nagrodę
@@ -8,7 +8,7 @@ Welcome to the Spin-Land wiki!
 * Gracz sprzedaje zdobyte zbiory na targu za które zdobywa pieniądze
 * loop
 
-#### 2. SYMBOLE
+# 2. SYMBOLE
 ```
 * Skater - funkcja specjalna      | Szansa 2%
 * Nasiono - nasiono do posadzenia | Szansa 5%
@@ -21,7 +21,7 @@ Welcome to the Spin-Land wiki!
 * Kaska Mała - mała kaska         | Szansa 20%
 ```
 
-#### 3. LINIE
+# 3. LINIE
 ```
 [X][X][X]    [ ][ ][ ]    [ ][ ][ ]   [ ][ ][X]    [X][ ][ ] 
 [ ][ ][ ]    [X][X][X]    [ ][ ][ ]   [ ][X][ ]    [ ][X][ ]
