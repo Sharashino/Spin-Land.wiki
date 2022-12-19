@@ -1,11 +1,12 @@
 Welcome to the Spin-Land wiki!
 
 #### 1. LOOP
-* Gracz klika spin
-* Z puli losowo losuje się 9 symboli
-* Przy trafieniu 3 symboli skater gracz wygrywa super funkcję 
-* przy trafieniu innej kombinacji gracz wygrywa 
-
+* Gracz wybiera ilość pieniędzy za które chce zakręcić
+* Losowo z puli losuje się 9 symboli
+* Gracz wygrywa wylosowaną nagrodę
+* Gracz zdobywa nasiona, podlewa, nawozi i ścina zbiory
+* Gracz sprzedaje zdobyte zbiory na targu za które zdobywa pieniądze
+* loop
 
 #### 2. SYMBOLE
 * Skater - funkcja specjalna      | Szansa 2%
