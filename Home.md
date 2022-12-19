@@ -33,12 +33,10 @@ Welcome to the Spin-Land wiki!
 
 Gracz posiada ogród, który rozwija dzięki wygranym na maszynie. Ogród widoczny jest z góry.
 ```
-[ ][ ][ ][ ] X [ ]
-[ ][ ][ ][ ] X [ ]
-[ ][ ][ ][ ] X [ ]
-[ ][ ][ ][ ] X [ ]
- X  X  X  X  X [ ]
-[ ][ ][ ][ ][ ][ ]
+[ ][ ][ ][ ]
+[ ][ ][ ][ ]
+[ ][ ][ ][ ]
+[ ][ ][ ][ ]
 ```
 Przy rozpoczęciu gry gracz otrzymuje ogród który jest zapełniony chwastami i dużymi kamieniami - uniemożliwiającymi sadzenie roślin w tym miejscu. Dodatkowo w trakcie rozgrywki w ogrodzie mogą wyrastać chwasty. Gracz z czasem może powiększyć swoje pole uprawne.
 
